@@ -345,6 +345,11 @@
     @media (max-width: 520px) {
       .links .iconLink { min-height: 44px; }
     }
+    .fundingItem { padding: 16px 0; border-bottom: 1px solid var(--line); }
+    .fundingItem p { margin: 0; }
+    .fundingItem > p:first-child { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 20px; }
+    .fundingDate, .fundingDetail { color: var(--muted); font-size: 13px; }
+    .fundingItem .fundingDetail { margin-top: 4px; }
   </style>
 </head>
 <body>
@@ -757,6 +762,25 @@
       <!-- <div class="footer">
         Tip: Put your CV link above. Upload a photo as <code>assets/profile.jpg</code>.
       </div> -->
+    </section>
+
+    <!-- Funding -->
+    <section class="section">
+      <div class="sectionHeading">
+        <h2>Funding</h2>
+        <span class="sectionRule" aria-hidden="true"></span>
+      </div>
+      <div class="fundingList">
+        <div class="fundingItem">
+          <p><b>KISTI National Supercomputer HANGANG</b><span class="fundingDate">Dec. 2026 – Mar. 2027</span></p>
+          <p class="fundingDetail">Principal Investigator · R&amp;D Innovation Program (Exploratory Research)</p>
+          <p class="fundingDetail">Computing resource support for GH200-based GUI and coding agents.</p>
+        </div>
+        <div class="fundingItem">
+          <p><b>InnoCORE Fellowship, KAIST</b></p>
+          <p class="fundingDetail">Postdoctoral research fellowship</p>
+        </div>
+      </div>
     </section>
 
     <!-- Academic Services -->
