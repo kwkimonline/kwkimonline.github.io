@@ -350,6 +350,29 @@
     .fundingItem > p:first-child { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 20px; }
     .fundingDate, .fundingDetail { color: var(--muted); font-size: 13px; }
     .fundingItem .fundingDetail { margin-top: 4px; }
+
+    /* Venue and resource links share a compact, wrapping metadata row. */
+    .paperMeta {
+      grid-row: 3;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 2px 16px;
+      margin-top: 2px;
+      min-width: 0;
+    }
+    .paperMeta .paperVenue {
+      flex: 1 1 180px;
+      margin: 0;
+      min-width: 0;
+    }
+    .paperMeta .paperLinks {
+      flex: 0 0 auto;
+      flex-wrap: nowrap;
+      margin: 0 0 0 auto;
+      gap: 14px;
+    }
+    .paperMeta .paperLink { white-space: nowrap; }
   </style>
 </head>
 <body>
@@ -452,9 +475,12 @@
           <div>
             <div class="paperTitle">
               <span class="titleText">LayCraft: Crafting Layout Patterns from Language Instructions and Design Rules</span>
-              <span class="paperVenue"> · Under review (2026+)</span>
+              
             </div>
             <p class="paperAuthors">Kiyoung Kwon, Byungwoo Jeon, <b>Kunwoong Kim</b>, Junhoo Lee, Minhyun Lee, Seong-Jin Park, Jinwoo Shin</p>
+            <div class="paperMeta">
+              <span class="paperVenue"> · Under review (2026+)</span>
+            </div>
           </div>
         </article>
 
@@ -462,9 +488,12 @@
           <div>
             <div class="paperTitle">
               <span class="titleText">COPS: Active Failure Synthesis for Failure Attribution in Multi-Agent Systems</span>
-              <span class="paperVenue"> · Under review (2026+)</span>
+              
             </div>
             <p class="paperAuthors">Dongha Lim, <b>Kunwoong Kim</b>, Daewon Choi, Hyunjun Jeon, Hyunkyu Kim, Yeeun Yoo, Youngjun Kwak, Jinwoo Shin, Daehee Han</p>
+            <div class="paperMeta">
+              <span class="paperVenue"> · Under review (2026+)</span>
+            </div>
           </div>
         </article>
 
@@ -472,9 +501,12 @@
           <div>
             <div class="paperTitle">
               <span class="titleText">What Research Leaves Behind?: Distilling Researcher Guidance into Skills That Shape How Agents Work</span>
-              <span class="paperVenue"> · Under review (2026+)</span>
+              
             </div>
             <p class="paperAuthors">Byungjun Yoon, Woomin Song, Junhoo Lee, Daewon Choi, Yumin Choi, <b>Kunwoong Kim</b>, Jinheon Baek, Jinwoo Shin, Kimin Lee</p>
+            <div class="paperMeta">
+              <span class="paperVenue"> · Under review (2026+)</span>
+            </div>
           </div>
         </article> -->
 
@@ -484,14 +516,18 @@
               <a href="https://arxiv.org/abs/2610.19583" target="_blank" rel="noopener">
                 Who's Behind the Text? Robust Model Authorship Attribution
               </a>
-              <span class="paperVenue"> · Under review (2026+)</span>
+              
             </div>
             <p class="paperAuthors">Minseok Ko, Hyunseok Lee, Woomin Song, Beomjun Kim, Jinwoo Shin, <b>Kunwoong Kim</b><sup class="authorMark" title="Corresponding author">◇</sup></p>
-            <p class="paperLinks">
+            <div class="paperMeta">
+              <span class="paperVenue"> · Under review (2026+)</span>
+              <p class="paperLinks">
               <a class="paperLink" href="https://komseok0109.github.io/ATLAS/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-globe"/></svg>Project</a>
               <a class="paperLink" href="https://github.com/komseok0109/ATLAS" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-code"/></svg>Code</a>
               <a class="paperLink" href="https://huggingface.co/spaces/ming9999/ATLAS-demo" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-demo"/></svg>Demo</a>
             </p>
+            </div>
+            
           </div>
         </article>
 
@@ -501,12 +537,16 @@
               <a href="https://arxiv.org/abs/2606.29791" target="_blank" rel="noopener">
                 What Drives the Inlier-Memorization Effect? A Theory of Outlier Detection via Early Training Dynamics
               </a>
-              <span class="paperVenue"> · ICLR 2027</span>
+              
             </div>
             <p class="paperAuthors"><b>Kunwoong Kim</b>, Dongha Kim</p>
-            <p class="paperLinks">
+            <div class="paperMeta">
+              <span class="paperVenue"> · ICLR 2027</span>
+              <p class="paperLinks">
               <a class="paperLink" href="https://kwkimonline.github.io/im-effect/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-globe"/></svg>Project</a>
             </p>
+            </div>
+            
           </div>
         </article>
 
@@ -516,9 +556,12 @@
               <a href="https://arxiv.org/abs/2609.06598" target="_blank" rel="noopener">
                 Deep Barycentric Regression for Optimal Transport Map Estimation and Its Statistical Optimality
               </a>
-              <span class="paperVenue"> · NeurIPS 2026</span>
+              
             </div>
             <p class="paperAuthors"><b>Kunwoong Kim</b>, Insung Kong, Yongdai Kim</p>
+            <div class="paperMeta">
+              <span class="paperVenue"> · NeurIPS 2026</span>
+            </div>
             <p class="paperHonor">
               <span class="paperBadge">Spotlight Presentation</span>
               <span class="paperRate">(292/30709=0.95%)</span>
@@ -530,9 +573,12 @@
           <div>
             <div class="paperTitle">
               <span class="titleText">DoG: Sniffing Out Overconfidence in LLM Agents via Post-hoc Trajectory Restructuring</span>
-              <span class="paperVenue"> · NeurIPS 2026</span>
+              
             </div>
             <p class="paperAuthors">Hyunjun Jeon, Dongha Lim, <b>Kunwoong Kim</b>, Daewon Choi, Jinwoo Shin</p>
+            <div class="paperMeta">
+              <span class="paperVenue"> · NeurIPS 2026</span>
+            </div>
           </div>
         </article>
 
@@ -542,9 +588,12 @@
               <a href="https://arxiv.org/abs/2606.14106" target="_blank" rel="noopener">
                 Naive Visual Memory is Not Enough: A Failure-Mode Study of GUI Agents
               </a>
-              <span class="paperVenue"> · ICML 2026 workshop FAGEN (Failure Modes in Agentic AI) </span>
+              
             </div>
             <p class="paperAuthors">Seoyoung Choi, Minseok Ko, Hyunseok Lee, <b>Kunwoong Kim</b>, Woomin Song, Chanseok Jeon, Jinwoo Shin </p>
+            <div class="paperMeta">
+              <span class="paperVenue"> · ICML 2026 workshop FAGEN (Failure Modes in Agentic AI) </span>
+            </div>
           </div>
         </article>
 
@@ -554,12 +603,16 @@
               <a href="https://openreview.net/forum?id=17UDRTRLmp" target="_blank" rel="noopener">
                 Doubly-Regressing Approach for Subgroup Fairness
               </a>
-              <span class="paperVenue"> · ICLR 2026</span>
+              
             </div>
             <p class="paperAuthors"><b>Kunwoong Kim</b><sup class="authorMark" title="Co-first author">*</sup>, Kyungseon Lee, Jihu Lee, Dongyoon Yang, Yongdai Kim</p>
-            <p class="paperLinks">
+            <div class="paperMeta">
+              <span class="paperVenue"> · ICLR 2026</span>
+              <p class="paperLinks">
               <a class="paperLink" href="https://github.com/subgroup-fair/draf" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-code"/></svg>Code</a>
             </p>
+            </div>
+            
           </div>
         </article>
 
@@ -569,9 +622,12 @@
               <a href="https://openreview.net/forum?id=sIjFXzEOOH" target="_blank" rel="noopener">
                 A Fair Bayesian Inference through Matched Gibbs Posterior
               </a>
-              <span class="paperVenue"> · ICLR 2026</span>
+              
             </div>
             <p class="paperAuthors">Jihu Lee, <b>Kunwoong Kim</b>, Sehyun Park, Insung Kong, Dongyoon Yang, Yongdai Kim</p>
+            <div class="paperMeta">
+              <span class="paperVenue"> · ICLR 2026</span>
+            </div>
           </div>
         </article>
 
@@ -581,9 +637,12 @@
               <a href="https://ojs.aaai.org/index.php/AAAI/article/view/39663/43624" target="_blank" rel="noopener">
                 Fair Model-based Clustering
               </a>
-              <span class="paperVenue"> · AAAI 2026</span>
+              
             </div>
             <p class="paperAuthors">Jinwon Park, <b>Kunwoong Kim</b>, Jihu Lee, Yongdai Kim</p>
+            <div class="paperMeta">
+              <span class="paperVenue"> · AAAI 2026</span>
+            </div>
           </div>
         </article>
 
@@ -593,9 +652,12 @@
               <a href="https://doi.org/10.1016/j.neunet.2026.109589" target="_blank" rel="noopener">
                 ReLU Integral Probability Metric and its Applications
               </a>
-              <span class="paperVenue"> · Neural Networks 2026</span>
+              
             </div>
             <p class="paperAuthors">Yuha Park, <b>Kunwoong Kim</b>, Insung Kong, Yongdai Kim</p>
+            <div class="paperMeta">
+              <span class="paperVenue"> · Neural Networks 2026</span>
+            </div>
           </div>
         </article>
 
@@ -603,9 +665,12 @@
           <div>
             <div class="paperTitle">
               <span class="titleText">Approximating the Posterior Distribution of Bayesian Deep Neural Networks by a Deep Neural Network</span>
-              <span class="paperVenue"> · Under review (2026+)</span>
+              
             </div>
             <p class="paperAuthors">Sehyun Park, Yunseop Shin, <b>Kunwoong Kim</b>, Jihu Lee, Yongdai Kim</p>
+            <div class="paperMeta">
+              <span class="paperVenue"> · Under review (2026+)</span>
+            </div>
           </div>
         </article>
 
@@ -615,9 +680,12 @@
               <a href="https://www.arxiv.org/abs/2506.12839" target="_blank" rel="noopener">
                 Fair Bayesian Model-based Clustering
               </a>
-              <span class="paperVenue"> · Under review (2026+)</span>
+              
             </div>
             <p class="paperAuthors">Jihu Lee, <b>Kunwoong Kim</b><sup class="authorMark" title="Co-first author">*</sup>, Hankyo Jeong, Yongdai Kim</p>
+            <div class="paperMeta">
+              <span class="paperVenue"> · Under review (2026+)</span>
+            </div>
           </div>
         </article>
 
@@ -627,10 +695,13 @@
               <a href="https://www.techscience.com/CMES/v149n2/69805/pdf" target="_blank" rel="noopener">
                 Internal Fairness for Artificial Intelligence
               </a>
+              
+            </div>
+            <p class="paperAuthors">Sehyun Park, <b>Kunwoong Kim</b><sup class="authorMark" title="Co-first author">*</sup>, Sara Kim, Kyusang Yu, Yongdai Kim</p>
+            <div class="paperMeta">
               <span class="paperVenue"> · Computer Modeling in Engineering &amp; Sciences (CMES) 2026, Special Issue on Applied Machine Learning for FAIR and Responsible Modelling
               </span>
             </div>
-            <p class="paperAuthors">Sehyun Park, <b>Kunwoong Kim</b><sup class="authorMark" title="Co-first author">*</sup>, Sara Kim, Kyusang Yu, Yongdai Kim</p>
           </div>
         </article>
 
@@ -640,12 +711,16 @@
               <a href="https://proceedings.mlr.press/v267/kim25t" target="_blank" rel="noopener">
                 Fair Clustering via Alignment
               </a>
-              <span class="paperVenue"> · ICML 2025</span>
+              
             </div>
             <p class="paperAuthors"><b>Kunwoong Kim</b>, Jihu Lee, Sangchul Park, Yongdai Kim</p>
-            <p class="paperLinks">
+            <div class="paperMeta">
+              <span class="paperVenue"> · ICML 2025</span>
+              <p class="paperLinks">
               <a class="paperLink" href="https://github.com/kwkimonline/FCA" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-code"/></svg>Code</a>
             </p>
+            </div>
+            
           </div>
         </article>
 
@@ -655,12 +730,16 @@
               <a href="https://openreview.net/pdf?id=dHljjaNHh1" target="_blank" rel="noopener">
                 Fairness Through Matching
               </a>
-              <span class="paperVenue"> · Transactions on Machine Learning Research (TMLR) 2025</span>
+              
             </div>
             <p class="paperAuthors"><b>Kunwoong Kim</b>, Insung Kong, Jongjin Lee, Minwoo Chae, Sangchul Park, Yongdai Kim</p>
-            <p class="paperLinks">
+            <div class="paperMeta">
+              <span class="paperVenue"> · Transactions on Machine Learning Research (TMLR) 2025</span>
+              <p class="paperLinks">
               <a class="paperLink" href="https://github.com/kwkimonline/FTM" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-code"/></svg>Code</a>
             </p>
+            </div>
+            
           </div>
         </article>
 
@@ -670,12 +749,16 @@
               <a href="https://ieeexplore.ieee.org/document/10874180" target="_blank" rel="noopener">
                 Fair Representation Learning for Continuous Sensitive Attributes Using Expectation of Integral Probability Metrics
               </a>
-              <span class="paperVenue"> · IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI) 2025</span>
+              
             </div>
             <p class="paperAuthors">Insung Kong, <b>Kunwoong Kim</b><sup class="authorMark" title="Co-first author">*</sup>, Yongdai Kim</p>
-            <p class="paperLinks">
+            <div class="paperMeta">
+              <span class="paperVenue"> · IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI) 2025</span>
+              <p class="paperLinks">
               <a class="paperLink" href="https://github.com/kwkimonline/FREM" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-code"/></svg>Code</a>
             </p>
+            </div>
+            
           </div>
         </article>
 
@@ -685,12 +768,16 @@
               <a href="https://proceedings.mlr.press/v235/kim24h.html" target="_blank" rel="noopener">
                 ODIM: Outlier Detection via Likelihood of Under-Fitted Generative Models
               </a>
-              <span class="paperVenue"> · ICML 2024</span>
+              
             </div>
             <p class="paperAuthors">Dongha Kim, Jaesung Hwang, Jongjin Lee, <b>Kunwoong Kim</b>, Yongdai Kim</p>
-            <p class="paperLinks">
+            <div class="paperMeta">
+              <span class="paperVenue"> · ICML 2024</span>
+              <p class="paperLinks">
               <a class="paperLink" href="https://github.com/jshwang0311/ODIM" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-code"/></svg>Code</a>
             </p>
+            </div>
+            
           </div>
         </article>
 
@@ -700,9 +787,12 @@
               <a href="https://ojs.aaai.org/index.php/AAAI/article/view/29209" target="_blank" rel="noopener">
                 IOFM: Using the Interpolation Technique on the Over-Fitted Models to Identify Clean-Annotated Samples
               </a>
-              <span class="paperVenue"> · AAAI 2024</span>
+              
             </div>
             <p class="paperAuthors">Dongha Kim, Yongchan Choi, <b>Kunwoong Kim</b>, Ilsang Ohn, Yongdai Kim</p>
+            <div class="paperMeta">
+              <span class="paperVenue"> · AAAI 2024</span>
+            </div>
           </div>
         </article>
 
@@ -714,9 +804,12 @@
               <a href="https://onlinelibrary.wiley.com/doi/10.1002/sam.11616" target="_blank" rel="noopener">
                 L<sub>q</sub> Regularization for Fair Artificial Intelligence Robust to Covariate Shift
               </a>
-              <span class="paperVenue"> · Statistical Analysis and Data Mining 2023</span>
+              
             </div>
             <p class="paperAuthors">Seonghyeon Kim, Sara Kim, <b>Kunwoong Kim</b>, Yongdai Kim</p>
+            <div class="paperMeta">
+              <span class="paperVenue"> · Statistical Analysis and Data Mining 2023</span>
+            </div>
           </div>
         </article>
 
@@ -726,12 +819,16 @@
               <a href="https://proceedings.mlr.press/v162/kim22b" target="_blank" rel="noopener">
                 Learning Fair Representation with a Parametric Integral Probability Metric
               </a>
-              <span class="paperVenue"> · ICML 2022</span>
+              
             </div>
             <p class="paperAuthors">Dongha Kim, <b>Kunwoong Kim</b>, Insung Kong, Ilsang Ohn, Yongdai Kim</p>
-            <p class="paperLinks">
+            <div class="paperMeta">
+              <span class="paperVenue"> · ICML 2022</span>
+              <p class="paperLinks">
               <a class="paperLink" href="https://github.com/kwkimonline/sIPM-LFR" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-code"/></svg>Code</a>
             </p>
+            </div>
+            
           </div>
         </article>
 
@@ -741,12 +838,16 @@
               <a href="https://doi.org/10.1016/j.neunet.2022.07.027" target="_blank" rel="noopener">
                 SLIDE: A Surrogate Fairness Constraint to Ensure Fairness Consistency
               </a>
-              <span class="paperVenue"> · Neural Networks 2022</span>
+              
             </div>
             <p class="paperAuthors"><b>Kunwoong Kim</b>, Ilsang Ohn, Sara Kim, Yongdai Kim</p>
-            <p class="paperLinks">
+            <div class="paperMeta">
+              <span class="paperVenue"> · Neural Networks 2022</span>
+              <p class="paperLinks">
               <a class="paperLink" href="https://github.com/kwkimonline/SLIDE" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-code"/></svg>Code</a>
             </p>
+            </div>
+            
           </div>
         </article>
 
@@ -754,9 +855,12 @@
           <div>
             <div class="paperTitle">
               <span class="titleText">COVAriance-Induced Fairness Gap Penalty for Subgroup-Fair Clustering</span>
-              <span class="paperVenue"> · Under review (2026+)</span>
+              
             </div>
             <p class="paperAuthors">Kyungseon Lee, Hankyo Jeong, <b>Kunwoong Kim</b>, Kwanho Lee, Yongdai Kim</p>
+            <div class="paperMeta">
+              <span class="paperVenue"> · Under review (2026+)</span>
+            </div>
           </div>
         </article> -->
 
