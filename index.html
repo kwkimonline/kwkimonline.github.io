@@ -405,6 +405,33 @@
       .fieldToolbar { gap: 9px; }
       .fieldChoices { gap: 6px; padding-left: 9px; }
     }
+
+    .disclosureSection { margin-top: 28px; }
+    .sectionDisclosure > summary {
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+      gap: 12px;
+      min-height: 44px;
+      cursor: pointer;
+      list-style: none;
+    }
+    .sectionDisclosure > summary::-webkit-details-marker { display: none; }
+    .sectionDisclosure > summary h2 { font-size: 24px; }
+    .sectionDisclosure > summary svg {
+      width: 18px; height: 18px; flex: 0 0 auto;
+      fill: none; stroke: var(--muted); stroke-width: 1.7;
+      stroke-linecap: round; stroke-linejoin: round;
+    }
+    .sectionDisclosure[open] > summary svg { transform: rotate(90deg); }
+    .sectionDisclosure[open] > summary { margin-bottom: 12px; }
+    .sectionDisclosure > summary:focus-visible {
+      outline: 3px solid rgba(40, 93, 76, .24);
+      outline-offset: 4px; border-radius: 4px;
+    }
+    @media (max-width: 520px) {
+      .sectionDisclosure > summary h2 { font-size: 23px; }
+    }
   </style>
 </head>
 <body>
@@ -878,12 +905,23 @@
       </div> -->
     </section>
 
-    <!-- Funding -->
+    <!-- Academic Services -->
     <section class="section">
       <div class="sectionHeading">
-        <h2>Research Support</h2>
+        <h2>Academic Services</h2>
       </div>
-      <div class="fundingList">
+
+      <div class="serviceList">
+        <p><b>Area Chair:</b> ICLR (2027~)</p>
+        <p><b>Conference Reviewer:</b> NeurIPS, ICML, ICLR, AISTATS, CVPR, ACL (ARR)</p>
+        <p><b>Journal Reviewer:</b> TMLR</p>
+      </div>
+    </section>
+
+    <section class="section disclosureSection">
+      <details class="sectionDisclosure">
+        <summary><h2>Research Support</h2><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m7 4 6 6-6 6"/></svg></summary>
+        <div class="fundingList">
         <div class="fundingItem">
           <p><b>KISTI National Supercomputer Hangang</b><span class="fundingDate">Dec. 2026 – Mar. 2027</span></p>
           <p class="fundingDetail">Principal Investigator · R&amp;D Innovation Program (Exploratory Research)</p>
@@ -893,15 +931,14 @@
           <p><b>InnoCORE Fellowship, KAIST</b><span class="fundingDate">Mar. 2026 – Present</span></p>
           <p class="fundingDetail">Postdoctoral research fellowship</p>
         </div>
-      </div>
+        </div>
+      </details>
     </section>
 
-    <!-- Talks -->
-    <section class="section">
-      <div class="sectionHeading">
-        <h2>Talks</h2>
-      </div>
-      <div class="talkList">
+    <section class="section disclosureSection">
+      <details class="sectionDisclosure">
+        <summary><h2>Talks</h2><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m7 4 6 6-6 6"/></svg></summary>
+        <div class="talkList">
         <div class="fundingItem">
           <p><b>Representation-Aligned Auxiliary Supervision for Language Model Adaptation</b><span class="fundingDate">Dec. 12, 2026</span></p>
           <p class="fundingDetail">Oral presentation on behalf of the authors · <a href="https://lp4fm.github.io/" target="_blank" rel="noopener">LP4FM Workshop, NeurIPS 2026</a> · Sydney, Australia</p>
@@ -930,20 +967,8 @@
           <p><b>ODIM: Outlier Detection via Likelihood of Under-Fitted Generative Models</b><span class="fundingDate">Aug. 2024</span></p>
           <p class="fundingDetail">Conference talk · Korean Artificial Intelligence Association Summer Conference</p>
         </div>
-      </div>
-    </section>
-
-    <!-- Academic Services -->
-    <section class="section">
-      <div class="sectionHeading">
-        <h2>Academic Services</h2>
-      </div>
-
-      <div class="serviceList">
-        <p><b>Area Chair:</b> ICLR (2027~)</p>
-        <p><b>Conference Reviewer:</b> NeurIPS, ICML, ICLR, AISTATS, CVPR, ACL (ARR)</p>
-        <p><b>Journal Reviewer:</b> TMLR</p>
-      </div>
+        </div>
+      </details>
     </section>
 
   </main>
