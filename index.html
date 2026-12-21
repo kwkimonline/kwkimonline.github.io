@@ -375,6 +375,36 @@
       gap: 14px;
     }
     .paperMeta .paperLink { white-space: nowrap; }
+
+    /* All combines the three research areas; a divider separates the choices. */
+    .fieldToolbar { align-items: flex-start; flex-wrap: nowrap; gap: 12px; }
+    .fieldAll {
+      display: inline-flex;
+      align-items: center;
+      flex: 0 0 auto;
+      gap: 6px;
+    }
+    .fieldAll svg {
+      width: 20px;
+      height: 18px;
+      fill: currentColor;
+      fill-opacity: .08;
+      stroke: currentColor;
+      stroke-width: 1.3;
+    }
+    .fieldChoices {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      border-left: 1px solid var(--line);
+      padding-left: 12px;
+      min-width: 0;
+    }
+    @media (max-width: 520px) {
+      .fieldToolbar { gap: 9px; }
+      .fieldChoices { gap: 6px; padding-left: 9px; }
+    }
   </style>
 </head>
 <body>
@@ -459,16 +489,17 @@
       <div class="pubToolbar">
         <div class="modeToggle" role="group" aria-label="How many papers to list">
           <button class="modeBtn" type="button" data-mode="selected" aria-pressed="true">Selected</button>
-          <button class="modeBtn" type="button" data-mode="all" aria-pressed="false">All</button>
+          <button class="modeBtn" type="button" data-mode="recent" aria-pressed="false">Recent</button>
         </div>
       </div>
 
       <div class="fieldToolbar" role="group" aria-label="Filter publications by research area">
-        <button class="fieldBtn" type="button" data-field-filter="all" aria-pressed="true">All</button>
+        <button class="fieldBtn fieldAll" type="button" data-field-filter="all" aria-pressed="true"><svg viewBox="0 0 24 20" aria-hidden="true"><circle cx="9" cy="8" r="5.5"/><circle cx="15" cy="8" r="5.5"/><circle cx="12" cy="13" r="5.5"/></svg>All</button>
+        <div class="fieldChoices">
         <button class="fieldBtn" type="button" data-field-filter="llm" aria-pressed="false">Language &amp; Vision</button>
-        <button class="fieldBtn" type="button" data-field-filter="trustworthy" aria-pressed="false">Trustworthy AI</button>
         <button class="fieldBtn" type="button" data-field-filter="ml" aria-pressed="false">Fundamental ML</button>
         <button class="fieldBtn" type="button" data-field-filter="ai4sci" aria-pressed="false">AI4Sci</button>
+        </div>
       </div>
 
       <div class="researchList" id="publication-list" aria-label="Publications">
@@ -526,7 +557,7 @@
           </div>
         </article> -->
 
-        <article class="paper" data-selected="true" data-year="2026" data-field="llm trustworthy">
+        <article class="paper" data-selected="true" data-year="2026" data-field="llm ml">
           <div>
             <div class="paperTitle">
               <a href="https://arxiv.org/abs/2610.19583" target="_blank" rel="noopener">
@@ -586,7 +617,7 @@
           </div>
         </article>
 
-        <article class="paper" data-selected="true" data-year="2026" data-field="llm trustworthy">
+        <article class="paper" data-selected="true" data-year="2026" data-field="llm ml">
           <div>
             <div class="paperTitle">
               <a href="https://arxiv.org/abs/2612.03206" target="_blank" rel="noopener">DoG: Sniffing Out Overconfidence in LLM Agents via Post-hoc Trajectory Restructuring</a>
@@ -615,7 +646,7 @@
           </div>
         </article>
 
-        <article class="paper" data-year="2026" data-field="trustworthy">
+        <article class="paper" data-year="2026" data-field="ml">
           <div>
             <div class="paperTitle">
               <a href="https://openreview.net/forum?id=17UDRTRLmp" target="_blank" rel="noopener">
@@ -634,7 +665,7 @@
           </div>
         </article>
 
-        <article class="paper" data-year="2026" data-field="trustworthy">
+        <article class="paper" data-year="2026" data-field="ml">
           <div>
             <div class="paperTitle">
               <a href="https://openreview.net/forum?id=sIjFXzEOOH" target="_blank" rel="noopener">
@@ -649,7 +680,7 @@
           </div>
         </article>
 
-        <article class="paper" data-year="2026" data-field="trustworthy">
+        <article class="paper" data-year="2026" data-field="ml">
           <div>
             <div class="paperTitle">
               <a href="https://ojs.aaai.org/index.php/AAAI/article/view/39663/43624" target="_blank" rel="noopener">
@@ -692,7 +723,7 @@
           </div>
         </article>
 
-        <article class="paper" data-year="2026" data-field="trustworthy">
+        <article class="paper" data-year="2026" data-field="ml">
           <div>
             <div class="paperTitle">
               <a href="https://www.arxiv.org/abs/2506.12839" target="_blank" rel="noopener">
@@ -707,7 +738,7 @@
           </div>
         </article>
 
-        <article class="paper" data-year="2026" data-field="trustworthy">
+        <article class="paper" data-year="2026" data-field="ml">
           <div>
             <div class="paperTitle">
               <a href="https://www.techscience.com/CMES/v149n2/69805/pdf" target="_blank" rel="noopener">
@@ -723,7 +754,7 @@
           </div>
         </article>
 
-        <article class="paper" data-selected="true" data-year="2025" data-field="trustworthy">
+        <article class="paper" data-selected="true" data-year="2025" data-field="ml">
           <div>
             <div class="paperTitle">
               <a href="https://proceedings.mlr.press/v267/kim25t" target="_blank" rel="noopener">
@@ -742,7 +773,7 @@
           </div>
         </article>
 
-        <article class="paper" data-year="2025" data-field="trustworthy">
+        <article class="paper" data-year="2025" data-field="ml">
           <div>
             <div class="paperTitle">
               <a href="https://openreview.net/pdf?id=dHljjaNHh1" target="_blank" rel="noopener">
@@ -761,7 +792,7 @@
           </div>
         </article>
 
-        <article class="paper" data-selected="true" data-year="2025" data-field="trustworthy">
+        <article class="paper" data-selected="true" data-year="2025" data-field="ml">
           <div>
             <div class="paperTitle">
               <a href="https://ieeexplore.ieee.org/document/10874180" target="_blank" rel="noopener">
@@ -816,7 +847,7 @@
 
 
 
-        <article class="paper" data-year="2023" data-field="trustworthy">
+        <article class="paper" data-year="2023" data-field="ml">
           <div>
             <div class="paperTitle">
               <a href="https://onlinelibrary.wiley.com/doi/10.1002/sam.11616" target="_blank" rel="noopener">
@@ -831,7 +862,7 @@
           </div>
         </article>
 
-        <article class="paper" data-selected="true" data-year="2022" data-field="trustworthy">
+        <article class="paper" data-selected="true" data-year="2022" data-field="ml">
           <div>
             <div class="paperTitle">
               <a href="https://proceedings.mlr.press/v162/kim22b" target="_blank" rel="noopener">
@@ -850,7 +881,7 @@
           </div>
         </article>
 
-        <article class="paper" data-selected="true" data-year="2022" data-field="trustworthy">
+        <article class="paper" data-selected="true" data-year="2022" data-field="ml">
           <div>
             <div class="paperTitle">
               <a href="https://doi.org/10.1016/j.neunet.2022.07.027" target="_blank" rel="noopener">
@@ -869,7 +900,7 @@
           </div>
         </article>
 
-        <!-- <article class="paper" data-year="2026" data-field="trustworthy">
+        <!-- <article class="paper" data-year="2026" data-field="ml">
           <div>
             <div class="paperTitle">
               <span class="titleText">COVAriance-Induced Fairness Gap Penalty for Subgroup-Fair Clustering</span>
@@ -937,7 +968,7 @@
       var mode = 'selected';
       var field = 'all';
 
-      // Keep the same chronological order in Selected and All.
+      // Recent keeps the current full list, sorted by year.
       papers.sort(function (a, b) {
         return Number(b.getAttribute('data-year')) - Number(a.getAttribute('data-year'));
       });
@@ -959,7 +990,7 @@
         });
 
         papers.forEach(function (paper) {
-          var matchesScope = mode === 'all' || paper.getAttribute('data-selected') === 'true';
+          var matchesScope = mode === 'recent' || paper.getAttribute('data-selected') === 'true';
           var fields = (paper.getAttribute('data-field') || '').split(/\s+/);
           var matchesField = field === 'all' || fields.indexOf(field) !== -1;
           var visible = matchesScope && matchesField;
@@ -969,7 +1000,7 @@
 
         empty.textContent = mode === 'selected'
           ? (field === 'all'
-              ? 'No papers are marked as selected yet. Switch to All to see everything.'
+              ? 'No papers are marked as selected yet. Switch to Recent to see the full list.'
               : 'No selected papers in this research area.')
           : 'No papers in this research area.';
         empty.hidden = shown > 0;
