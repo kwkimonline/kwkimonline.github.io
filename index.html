@@ -488,8 +488,8 @@
 
       <div class="pubToolbar">
         <div class="modeToggle" role="group" aria-label="How many papers to list">
-          <button class="modeBtn" type="button" data-mode="selected" aria-pressed="true">Selected</button>
-          <button class="modeBtn" type="button" data-mode="recent" aria-pressed="false">Recent</button>
+          <button class="modeBtn" type="button" data-mode="selected" aria-pressed="true">Selected / Recent</button>
+          <button class="modeBtn" type="button" data-mode="all" aria-pressed="false">All</button>
         </div>
       </div>
 
@@ -938,7 +938,7 @@
       var mode = 'selected';
       var field = 'all';
 
-      // Recent keeps the current full list, sorted by year.
+      // Keep both publication views sorted by year.
       papers.sort(function (a, b) {
         return Number(b.getAttribute('data-year')) - Number(a.getAttribute('data-year'));
       });
@@ -960,7 +960,7 @@
         });
 
         papers.forEach(function (paper) {
-          var matchesScope = mode === 'recent' || paper.getAttribute('data-selected') === 'true';
+          var matchesScope = mode === 'all' || paper.getAttribute('data-selected') === 'true';
           var fields = (paper.getAttribute('data-field') || '').split(/\s+/);
           var matchesField = field === 'all' || fields.indexOf(field) !== -1;
           var visible = matchesScope && matchesField;
@@ -970,7 +970,7 @@
 
         empty.textContent = mode === 'selected'
           ? (field === 'all'
-              ? 'No papers are marked as selected yet. Switch to Recent to see the full list.'
+              ? 'No papers are marked as selected yet. Switch to All to see the full list.'
               : 'No selected papers in this research area.')
           : 'No papers in this research area.';
         empty.hidden = shown > 0;
